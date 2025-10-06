@@ -1,0 +1,149 @@
+
+2025-04-06 19:45:39 - ?,?,?,?,?,?
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Undefined property: stdClass::$role_nm in /home1/agiletwn/public_html/scp/commn/tabl_dash.php on line 4
+2025-04-07 04:19:26 - ?,?,?,?,?,?
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[07-Apr-2025 04:19:26 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[07-Apr-2025 04:19:27 UTC] PHP Warning:  Undefined property: stdClass::$role_nm in /home1/agiletwn/public_html/scp/commn/tabl_dash.php on line 4
+2025-04-07 04:19:27 - ?,?,?,?,?,?
+[07-Apr-2025 04:19:38 UTC] PHP Warning:  Attempt to read property "objnm" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 55
+[07-Apr-2025 04:19:38 UTC] PHP Warning:  Attempt to read property "objnm" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 55
+2025-04-07 04:19:38 - ?,?,?,?,?,?
+2025-04-07 04:57:19 - ?,?,?,?,?,?
+2025-04-07 05:04:19 - ?,?,?,?,?,?
+2025-04-07 05:06:22 - ?,?,?,?,?,?
+2025-04-07 05:07:28 - ?,?,?,?,?,?
+2025-04-07 05:08:46 - ?,?,?,?,?,?
+2025-04-07 05:19:19 - ?,?,?,?,?,?
+2025-04-07 05:19:23 - ?,?,?,?,?,?
+2025-04-07 05:19:26 - ?,?,?,?,?,?
+2025-04-07 05:19:30 - ?,?,?,?,?,?
+2025-04-07 05:19:34 - ?,?,?,?,?,?
+2025-04-07 06:15:34 - ?,?,?,?,?,?
+2025-04-07 06:53:39 - ?,?,?,?,?,?
+2025-04-07 07:09:30 - ?,?,?,?,?,?
+2025-04-07 07:09:34 - ?,?,?,?,?,?
+2025-04-07 07:09:37 - ?,?,?,?,?,?
+[07-Apr-2025 07:18:41 UTC] PHP Warning:  Undefined property: stdClass::$pstatus in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 63
+[07-Apr-2025 07:18:41 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/src/Model/VehPass.php:63) in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 46
+2025-04-07 08:18:35 - ?,?,?,?,?,?
+2025-04-07 08:18:46 - ?,?,?,?,?,?
+2025-04-07 08:19:05 - ?,?,?,?,?,?
+2025-04-07 08:49:18 - ?,?,?,?,?,?
+2025-04-07 08:49:27 - ?,?,?,?,?,?
+2025-04-07 08:52:12 - ?,?,?,?,?,?
+2025-04-07 09:10:36 - ?,?,?,?,?,?
+2025-04-07 09:10:50 - ?,?,?,?,?,?
+2025-04-07 09:11:06 - ?,?,?,?,?,?
+2025-04-07 09:11:56 - ?,?,?,?,?,?
+2025-04-07 09:12:16 - ?,?,?,?,?,?
+2025-04-07 09:15:02 - ?,?,?,?,?,?
+2025-04-07 09:15:05 - ?,?,?,?,?,?
+2025-04-07 09:18:59 - ?,?,?,?,?,?
+[07-Apr-2025 09:19:34 UTC] PHP Warning:  Undefined variable $param in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 35
+[07-Apr-2025 09:19:34 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home1/agiletwn/public_html/scp/src/Model/Conn.php:30
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/src/Model/Conn.php(30): PDOStatement->execute(NULL)
+#1 /home1/agiletwn/public_html/scp/sgate/disp_pass.php(35): Model\Conn->execQuery('select * from v...', NULL, 1)
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Model/Conn.php on line 30
+2025-04-07 09:21:14 - ?,?,?,?,?,?
+2025-04-07 09:22:02 - ?,?,?,?,?,?
+2025-04-07 09:22:51 - ?,?,?,?,?,?
+2025-04-07 09:22:58 - ?,?,?,?,?,?
+2025-04-07 09:27:01 - ?,?,?,?,?,?
+2025-04-07 09:35:06 - ?,?,?,?,?,?
+2025-04-07 09:41:19 - ?,?,?,?,?,?
+2025-04-07 09:41:22 - ?,?,?,?,?,?
+2025-04-07 11:08:53 - ?,?,?,?,?,?
+2025-04-07 11:09:00 - ?,?,?,?,?,?
+2025-04-07 11:09:16 - ?,?,?,?,?,?
+2025-04-07 12:06:59 - ?,?,?,?,?,?
+2025-04-07 12:07:11 - ?,?,?,?,?,?
+2025-04-08 06:08:02 - ?,?,?,?,?,?
+2025-04-08 06:08:33 - ?,?,?,?,?,?
+2025-04-08 06:10:16 - ?,?,?,?,?,?
+2025-04-08 06:10:29 - ?,?,?,?,?,?
+2025-04-08 07:31:08 - ?,?,?,?,?,?
+2025-04-08 08:20:29 - ?,?,?,?,?,?
+[08-Apr-2025 09:35:32 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[08-Apr-2025 09:35:35 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[08-Apr-2025 09:35:45 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[08-Apr-2025 09:35:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[08-Apr-2025 09:38:02 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[08-Apr-2025 09:38:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+2025-04-08 10:52:08 - ?,?,?,?,?,?
+2025-04-08 11:30:39 - ?,?,?,?,?,?
+2025-04-08 12:04:12 - ?,?,?,?,?,?
+2025-04-09 07:58:03 - ?,?,?,?,?,?
+2025-04-09 10:25:53 - ?,?,?,?,?,?
+2025-04-09 11:33:03 - ?,?,?,?,?,?
+2025-04-09 11:33:49 - ?,?,?,?,?,?
+2025-04-09 11:34:45 - ?,?,?,?,?,?
+2025-04-09 12:05:55 - ?,?,?,?,?,?
+2025-04-09 12:50:57 - ?,?,?,?,?,?
+2025-04-10 06:55:03 - ?,?,?,?,?,?
+2025-04-10 06:55:15 - ?,?,?,?,?,?
+2025-04-10 06:55:28 - ?,?,?,?,?,?
+[10-Apr-2025 11:58:06 Asia/Kolkata] PHP Warning:  Attempt to read property "objnm" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 72
+[10-Apr-2025 07:30:28 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[10-Apr-2025 07:30:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[10-Apr-2025 17:04:40 Asia/Kolkata] PHP Warning:  Attempt to read property "objnm" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 72
+[11-Apr-2025 03:49:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'where pass_id = ? and vlog_st = ?' at line 1 in /home1/agiletwn/public_html/scp/src/Model/Conn.php:29
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/src/Model/Conn.php(29): PDO->prepare('select max(vlog...')
+#1 /home1/agiletwn/public_html/scp/src/Model/VehPass.php(183): Model\Conn->execQuery('select max(vlog...', Array, 1)
+#2 /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php(34): Model\VehPass->getNextNo(Object(stdClass))
+#3 /home1/agiletwn/public_html/scp/sgate/disp_pass.php(25): Contr\VehPassContr->updtVPStatus(Object(stdClass))
+#4 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Model/Conn.php on line 29
+[11-Apr-2025 05:35:46 UTC] PHP Fatal error:  Uncaught Error: Class "Model\VehPass" not found in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php:6
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/autoload.php(11): require()
+#1 /home1/agiletwn/public_html/scp/sgate/disp_pass.php(6): {closure}('Contr\\VehPassCo...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php on line 6
+[11-Apr-2025 05:36:42 UTC] PHP Fatal error:  Uncaught Error: Class "Model\VehPass" not found in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php:6
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/autoload.php(11): require()
+#1 /home1/agiletwn/public_html/scp/sgate/disp_pass.php(6): {closure}('Contr\\VehPassCo...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php on line 6
+[11-Apr-2025 09:39:58 UTC] PHP Warning:  Undefined variable $rest in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 181
+[11-Apr-2025 09:39:58 UTC] PHP Warning:  Attempt to read property "pstatus" on null in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 181
+[11-Apr-2025 09:42:01 UTC] PHP Warning:  Undefined variable $rest in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 181
+[11-Apr-2025 09:42:01 UTC] PHP Warning:  Attempt to read property "pstatus" on null in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 181
+[11-Apr-2025 18:14:55 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[11-Apr-2025 18:14:56 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[12-Apr-2025 00:30:34 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[12-Apr-2025 00:30:34 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[14-Apr-2025 18:24:21 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[14-Apr-2025 18:24:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[15-Apr-2025 18:45:46 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[15-Apr-2025 18:45:47 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[16-Apr-2025 10:35:08 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[16-Apr-2025 10:35:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[16-Apr-2025 19:00:35 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[16-Apr-2025 19:00:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[17-Apr-2025 13:11:28 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[17-Apr-2025 13:11:28 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[19-Apr-2025 19:10:05 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[19-Apr-2025 19:10:05 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[20-Apr-2025 04:10:15 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[20-Apr-2025 04:10:15 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[21-Apr-2025 11:19:21 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[21-Apr-2025 11:19:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[21-Apr-2025 20:14:01 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/sgate/disp_pass.php on line 16
+[21-Apr-2025 20:14:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/sgate/disp_pass.php:16) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12

@@ -1,0 +1,381 @@
+[16-Mar-2025 23:10:34 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Model\Pass::getCount(), 0 passed in /home1/agiletwn/public_html/scp/src/Contr/PassContr.php on line 11 and at least 1 expected in /home1/agiletwn/public_html/scp/src/Model/Pass.php:5
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/src/Contr/PassContr.php(11): Model\Pass->getCount()
+#1 /home1/agiletwn/public_html/scp/qinsp/dashboard.php(11): Contr\PassContr->readCount()
+#2 /home1/agiletwn/public_html/scp/qinsp/index.php(7): require('/home1/agiletwn...')
+#3 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Model/Pass.php on line 5
+[16-Mar-2025 23:16:28 UTC] PHP Fatal error:  Uncaught ArgumentCountError: Too few arguments to function Model\Pass::getCount(), 0 passed in /home1/agiletwn/public_html/scp/src/Contr/PassContr.php on line 11 and at least 1 expected in /home1/agiletwn/public_html/scp/src/Model/Pass.php:5
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/src/Contr/PassContr.php(11): Model\Pass->getCount()
+#1 /home1/agiletwn/public_html/scp/qinsp/dashboard.php(19): Contr\PassContr->readCount('select cstat   ...', Array)
+#2 /home1/agiletwn/public_html/scp/qinsp/index.php(7): require('/home1/agiletwn...')
+#3 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Model/Pass.php on line 5
+[16-Mar-2025 23:30:40 UTC] PHP Warning:  Undefined variable $cntr in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php on line 9
+[16-Mar-2025 23:30:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function updtQAD() on null in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php:9
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php on line 9
+[16-Mar-2025 23:32:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function Model\createVlog() in /home1/agiletwn/public_html/scp/src/Model/Pass.php:41
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/src/Contr/PassContr.php(27): Model\Pass->modQAD('update veh_pass...', Array)
+#1 /home1/agiletwn/public_html/scp/qinsp/disp_pass.php(14): Contr\PassContr->updtQAD('update veh_pass...', Array)
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Model/Pass.php on line 41
+[16-Mar-2025 23:34:48 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number in /home1/agiletwn/public_html/scp/src/Model/Pass.php:33
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/src/Model/Pass.php(33): PDOStatement->execute(Array)
+#1 /home1/agiletwn/public_html/scp/src/Model/Pass.php(41): Model\Pass->setVlog(Array)
+#2 /home1/agiletwn/public_html/scp/src/Contr/PassContr.php(27): Model\Pass->modQAD('update veh_pass...', Array)
+#3 /home1/agiletwn/public_html/scp/qinsp/disp_pass.php(14): Contr\PassContr->updtQAD('update veh_pass...', Array)
+#4 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Model/Pass.php on line 33
+[17-Mar-2025 00:34:06 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/incld/header.php:1) in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php on line 32
+[18-Mar-2025 14:54:25 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'agiletwn_bcpl.prgroup' doesn't exist in /home1/agiletwn/public_html/scp/incld/top_menu.php:29
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/top_menu.php(29): mysqli->query('select a.* from...')
+#1 /home1/agiletwn/public_html/scp/qinsp/index.php(5): require('/home1/agiletwn...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 29
+[18-Mar-2025 14:54:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'agiletwn_bcpl.prgroup' doesn't exist in /home1/agiletwn/public_html/scp/incld/top_menu.php:29
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/top_menu.php(29): mysqli->query('select a.* from...')
+#1 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(6): require('/home1/agiletwn...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 29
+[18-Mar-2025 14:54:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'agiletwn_bcpl.prgroup' doesn't exist in /home1/agiletwn/public_html/scp/incld/top_menu.php:29
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/top_menu.php(29): mysqli->query('select a.* from...')
+#1 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(6): require('/home1/agiletwn...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 29
+[18-Mar-2025 14:54:53 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'agiletwn_bcpl.prgroup' doesn't exist in /home1/agiletwn/public_html/scp/incld/top_menu.php:29
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/top_menu.php(29): mysqli->query('select a.* from...')
+#1 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(6): require('/home1/agiletwn...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 29
+[18-Mar-2025 14:55:08 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'agiletwn_bcpl.prgroup' doesn't exist in /home1/agiletwn/public_html/scp/incld/top_menu.php:29
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/top_menu.php(29): mysqli->query('select a.* from...')
+#1 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(6): require('/home1/agiletwn...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 29
+[18-Mar-2025 14:55:31 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'agiletwn_bcpl.prgroup' doesn't exist in /home1/agiletwn/public_html/scp/incld/top_menu.php:29
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/incld/top_menu.php(29): mysqli->query('select a.* from...')
+#1 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(6): require('/home1/agiletwn...')
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 29
+[21-Mar-2025 08:50:51 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[21-Mar-2025 08:52:48 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[21-Mar-2025 08:53:29 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[21-Mar-2025 08:54:37 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[21-Mar-2025 08:56:18 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[21-Mar-2025 08:57:05 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/index.php(7): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[23-Mar-2025 23:41:49 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[23-Mar-2025 23:44:16 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[23-Mar-2025 23:44:19 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/list_pass.php(8): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[24-Mar-2025 08:20:20 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/dashboard.php:10
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/index.php(7): require()
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/dashboard.php on line 10
+[24-Mar-2025 08:20:54 UTC] PHP Fatal error:  Uncaught Error: Class "Contr\PassContr" not found in /home1/agiletwn/public_html/scp/qinsp/list_pass.php:12
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/list_pass.php on line 12
+[24-Mar-2025 08:21:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Contr\VehPassContr::readPass() in /home1/agiletwn/public_html/scp/qinsp/list_pass.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/list_pass.php on line 20
+[24-Mar-2025 08:21:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Contr\VehPassContr::readPass() in /home1/agiletwn/public_html/scp/qinsp/list_pass.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/list_pass.php on line 20
+[24-Mar-2025 08:22:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Contr\VehPassContr::readPass() in /home1/agiletwn/public_html/scp/qinsp/list_pass.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/list_pass.php on line 20
+[24-Mar-2025 08:24:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Contr\VehPassContr::readPass() in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php:39
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php on line 39
+[02-Apr-2025 08:50:49 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[02-Apr-2025 08:50:49 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[02-Apr-2025 08:50:49 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[02-Apr-2025 08:50:49 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[02-Apr-2025 08:50:49 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[02-Apr-2025 08:50:49 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[02-Apr-2025 08:50:49 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[02-Apr-2025 10:54:56 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[02-Apr-2025 10:54:56 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[02-Apr-2025 10:54:56 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[02-Apr-2025 10:54:56 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[02-Apr-2025 10:54:56 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[02-Apr-2025 10:54:56 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[02-Apr-2025 10:54:56 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[02-Apr-2025 12:45:00 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[02-Apr-2025 12:45:00 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[02-Apr-2025 12:45:00 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[02-Apr-2025 12:45:00 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[02-Apr-2025 12:45:00 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[02-Apr-2025 12:45:00 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[02-Apr-2025 12:45:00 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[02-Apr-2025 19:29:21 UTC] PHP Warning:  Undefined array key "user_id" in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 59
+[02-Apr-2025 19:29:21 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/src/Model/VehPass.php:59) in /home1/agiletwn/public_html/scp/incld/verify.php on line 12
+[04-Apr-2025 08:50:31 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[04-Apr-2025 08:50:31 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[04-Apr-2025 08:50:31 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[04-Apr-2025 08:50:31 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[04-Apr-2025 08:50:31 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[04-Apr-2025 08:50:31 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[04-Apr-2025 08:50:31 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[04-Apr-2025 10:49:38 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[04-Apr-2025 10:49:38 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[04-Apr-2025 10:49:38 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[04-Apr-2025 10:49:38 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[04-Apr-2025 10:49:38 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[04-Apr-2025 10:49:38 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[04-Apr-2025 10:49:38 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[04-Apr-2025 11:56:56 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[04-Apr-2025 11:56:56 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[04-Apr-2025 11:56:56 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[04-Apr-2025 11:56:56 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[04-Apr-2025 11:56:56 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[04-Apr-2025 11:56:56 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[04-Apr-2025 11:56:56 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[05-Apr-2025 09:44:23 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[05-Apr-2025 09:44:23 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[05-Apr-2025 09:44:23 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[05-Apr-2025 09:44:23 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[05-Apr-2025 09:44:23 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[05-Apr-2025 09:44:23 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[05-Apr-2025 09:44:23 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[05-Apr-2025 10:50:39 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[05-Apr-2025 10:50:39 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[05-Apr-2025 10:50:39 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[05-Apr-2025 10:50:39 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[05-Apr-2025 10:50:39 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[05-Apr-2025 10:50:39 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[05-Apr-2025 10:50:39 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[05-Apr-2025 10:50:43 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 7
+[05-Apr-2025 10:50:43 UTC] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[05-Apr-2025 10:50:43 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 15
+[05-Apr-2025 10:50:43 UTC] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 19
+[05-Apr-2025 10:50:43 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 21
+[05-Apr-2025 10:50:43 UTC] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 39
+[05-Apr-2025 10:50:43 UTC] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 54
+[06-Apr-2025 11:50:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Contr\VehPassContr::modQAD() in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php:30
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/disp_pass.php(13): Contr\VehPassContr->updtQAD('update veh_pass...', Array)
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php on line 30
+[06-Apr-2025 11:55:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Contr\VehPassContr::modQAD() in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php:30
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/qinsp/disp_pass.php(13): Contr\VehPassContr->updtQAD('update veh_pass...', Array)
+#1 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Contr/VehPassContr.php on line 30
+2025-04-06 15:56:19 - ?,?,?,?,?
+2025-04-06 15:57:15 - ?,?,?,?,?,?
+2025-04-06 15:58:22 - ?,?,?,?,?,?
+2025-04-06 15:59:13 - ?,?,?,?,?,?
+2025-04-06 15:59:39 - ?,?,?,?,?,?
+2025-04-06 19:44:53 - ?,?,?,?,?,?
+2025-04-07 06:53:17 - ?,?,?,?,?,?
+[07-Apr-2025 07:19:18 UTC] PHP Warning:  Undefined property: stdClass::$pstatus in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 63
+2025-04-07 09:22:21 - ?,?,?,?,?,?
+2025-04-07 09:22:31 - ?,?,?,?,?,?
+2025-04-08 06:09:09 - ?,?,?,?,?,?
+2025-04-08 06:09:30 - ?,?,?,?,?,?
+2025-04-08 09:51:04 - ?,?,?,?,?,?
+[08-Apr-2025 09:52:30 UTC] PHP Warning:  Undefined property: stdClass::$zcomm in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php on line 168
+[08-Apr-2025 09:52:32 UTC] PHP Warning:  Undefined property: stdClass::$zcomm in /home1/agiletwn/public_html/scp/qinsp/disp_pass.php on line 168
+2025-04-08 09:55:50 - ?,?,?,?,?,?
+2025-04-10 06:53:08 - ?,?,?,?,?,?
+2025-04-10 06:53:31 - ?,?,?,?,?,?
+2025-04-10 06:53:42 - ?,?,?,?,?,?
+2025-04-10 06:53:58 - ?,?,?,?,?,?
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on array in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 80
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on array in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 95
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "zvehn" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 111
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "ztnam" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 115
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "zdnam" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 119
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "zmbno" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 123
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "zlrno" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 127
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "zlrdt" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 131
+[10-Apr-2025 09:01:26 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 135
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on array in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 80
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on array in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 95
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "zvehn" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 111
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "ztnam" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 115
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "zdnam" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 119
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "zmbno" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 123
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "zlrno" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 127
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "zlrdt" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 131
+[10-Apr-2025 09:02:36 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 135
+[10-Apr-2025 03:33:03 UTC] PHP Warning:  The use statement with non-compound name 'tcPDF' has no effect in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 03:33:03 UTC] PHP Fatal error:  Uncaught Error: Class "tcPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 7
+[10-Apr-2025 03:33:26 UTC] PHP Warning:  The use statement with non-compound name 'TCPDF' has no effect in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 03:33:26 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 7
+[10-Apr-2025 03:45:12 UTC] PHP Warning:  The use statement with non-compound name 'TCPDF' has no effect in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 03:45:12 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 7
+[10-Apr-2025 03:45:15 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 7
+[10-Apr-2025 03:45:19 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:7
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 7
+[10-Apr-2025 03:57:22 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:5
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 03:57:25 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:5
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 03:59:48 UTC] PHP Warning:  require(/../vendor/autoload.php): Failed to open stream: No such file or directory in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 3
+[10-Apr-2025 03:59:48 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:3
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 3
+[10-Apr-2025 04:00:06 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:5
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 04:25:14 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:5
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 04:25:17 UTC] PHP Fatal error:  Uncaught Error: Class "TCPDF" not found in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:5
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 5
+[10-Apr-2025 10:17:18 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 24
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 32
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 32
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 36
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 38
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 56
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 71
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on array in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 80
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on array in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 95
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "zvehn" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 111
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "ztnam" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 115
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "zdnam" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 119
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "zmbno" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 123
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "zlrno" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 127
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "zlrdt" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 131
+[10-Apr-2025 10:17:19 Asia/Kolkata] PHP Warning:  Attempt to read property "pass_id" on null in /home1/agiletwn/public_html/scp/qinsp/list_chln.php on line 135
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 24
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$user_id in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 32
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 32
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Attempt to read property "user_id" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 36
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 38
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$home_pg in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 56
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Attempt to read property "objky" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 71
+[10-Apr-2025 10:17:20 Asia/Kolkata] PHP Warning:  Undefined property: stdClass::$role_nm in /home1/agiletwn/public_html/scp/commn/tabl_dash.php on line 4
+[10-Apr-2025 04:51:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function execQuery() in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:8
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 8
+[10-Apr-2025 05:04:24 UTC] PHP Warning:  require(../incl/header.php): Failed to open stream: No such file or directory in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 4
+[10-Apr-2025 05:04:24 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '../incl/header.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/agiletwn/public_html/scp/qinsp/print_pass.php:4
+Stack trace:
+#0 {main}
+  thrown in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 4
+[10-Apr-2025 05:05:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/incld/header.php:1) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[10-Apr-2025 05:07:13 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/incld/header.php:1) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[10-Apr-2025 06:28:39 UTC] PHP Warning:  Undefined variable $items in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 28
+[10-Apr-2025 06:28:39 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 28
+[10-Apr-2025 06:28:39 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/qinsp/print_pass.php:28) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[10-Apr-2025 12:51:51 Asia/Kolkata] PHP Warning:  Attempt to read property "objnm" on null in /home1/agiletwn/public_html/scp/incld/top_menu.php on line 72
+[11-Apr-2025 09:41:19 UTC] PHP Warning:  Undefined variable $rest in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 181
+[11-Apr-2025 09:41:19 UTC] PHP Warning:  Attempt to read property "pstatus" on null in /home1/agiletwn/public_html/scp/src/Model/VehPass.php on line 181
+[11-Apr-2025 14:49:11 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 34
+[11-Apr-2025 14:49:11 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/qinsp/print_pass.php:34) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 14:49:23 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 34
+[11-Apr-2025 14:49:23 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/qinsp/print_pass.php:34) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 14:50:36 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 34
+[11-Apr-2025 14:50:36 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/qinsp/print_pass.php:34) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 15:02:08 UTC] PHP Warning:  Undefined property: stdClass::$erdat in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 55
+[11-Apr-2025 15:02:08 UTC] PHP Warning:  Undefined property: stdClass::$erdat in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 55
+[11-Apr-2025 15:02:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/qinsp/print_pass.php:55) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 15:04:33 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'as b on b.pass_id = a.pass_id where a.pass_id = ?' at line 1 in /home1/agiletwn/public_html/scp/src/Model/Util.php:28
+Stack trace:
+#0 /home1/agiletwn/public_html/scp/src/Model/Util.php(28): PDO->prepare('select a.*,b.er...')
+#1 /home1/agiletwn/public_html/scp/qinsp/print_pass.php(10): Model\Util->execQuery('select a.*,b.er...', Array)
+#2 {main}
+  thrown in /home1/agiletwn/public_html/scp/src/Model/Util.php on line 28
+[11-Apr-2025 23:18:14 UTC] PHP Warning:  Undefined property: stdClass::$zvehn in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 55
+[11-Apr-2025 23:18:14 UTC] PHP Warning:  Undefined property: stdClass::$erzet in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 56
+[11-Apr-2025 23:18:14 UTC] PHP Warning:  Undefined array key "thead" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 16680
+[11-Apr-2025 23:18:14 UTC] PHP Warning:  Undefined property: stdClass::$zvehn in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 55
+[11-Apr-2025 23:18:14 UTC] PHP Warning:  Undefined property: stdClass::$erzet in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 56
+[11-Apr-2025 23:18:14 UTC] PHP Warning:  Undefined array key "thead" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 16680
+[11-Apr-2025 23:18:14 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/qinsp/print_pass.php:55) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 23:18:18 UTC] PHP Warning:  Undefined property: stdClass::$zvehn in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 55
+[11-Apr-2025 23:18:18 UTC] PHP Warning:  Undefined property: stdClass::$erzet in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 56
+[11-Apr-2025 23:18:18 UTC] PHP Warning:  Undefined array key "thead" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 16680
+[11-Apr-2025 23:18:18 UTC] PHP Warning:  Undefined property: stdClass::$zvehn in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 55
+[11-Apr-2025 23:18:18 UTC] PHP Warning:  Undefined property: stdClass::$erzet in /home1/agiletwn/public_html/scp/qinsp/print_pass.php on line 56
+[11-Apr-2025 23:18:18 UTC] PHP Warning:  Undefined array key "thead" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 16680
+[11-Apr-2025 23:18:18 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/qinsp/print_pass.php:55) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 23:19:04 UTC] PHP Warning:  Undefined array key "thead" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 16680
+[11-Apr-2025 23:19:04 UTC] PHP Warning:  Undefined array key "thead" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 16680
+[11-Apr-2025 23:19:04 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php:16680) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 23:19:29 UTC] PHP Warning:  Undefined array key "thead" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 16680
+[11-Apr-2025 23:19:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php:16680) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
+[11-Apr-2025 23:51:27 UTC] PHP Warning:  Undefined array key "trids" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 19758
+[11-Apr-2025 23:51:27 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 19758
+[11-Apr-2025 23:51:27 UTC] PHP Warning:  Undefined array key "trids" in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 19790
+[11-Apr-2025 23:51:27 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 19790
+[11-Apr-2025 23:51:27 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php:19758) in /home1/agiletwn/public_html/scp/vendor/tecnickcom/tcpdf/tcpdf.php on line 7726
