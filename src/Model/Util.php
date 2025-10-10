@@ -3,9 +3,9 @@
     use \PDO;
     class Util  {
         private  $host = "agilesaptech.com";
-        private  $user = "agiletwn_bcpl";
-        private  $pass = "agiletwn_bcpl";
-        private  $dbnm = "agiletwn_bcpl";
+        private  $user = "agiletwn_ipro";
+        private  $pass = "agiletwn_ipro";
+        private  $dbnm = "agiletwn_ipro";
         private  $options;
         private  $conn;
         public function __construct() {
